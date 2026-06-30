@@ -1,0 +1,363 @@
+body {
+  background-image: url("imagenes/Fondos/fondoDificultad.png");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#titulo {
+  width: 40%;
+  height: 70px;
+  min-width: 417px;
+
+  background-color: white;
+  border-radius: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: "Comfortaa";
+  font-size: 20px;
+}
+
+.logotitulo {
+  width: 7%;
+}
+@keyframes spin {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin2 {
+  100% {
+    -webkit-transform: rotate(-360deg);
+    transform: rotate(-360deg);
+  }
+}
+#cabecera img:nth-child(1) {
+  animation: spin 2s linear infinite;
+}
+
+#cabecera img:nth-child(3) {
+  animation: spin2 2s linear infinite;
+}
+#icono img {
+  width: 100px;
+  position: absolute;
+  left: 10px;
+  top: 10px;
+}
+#cabecera {
+  display: flex;
+  flex-direction: row;
+  place-content: center;
+  position: absolute;
+  top: 5%;
+  align-items: center;
+}
+
+.lateral {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  height: 20%;
+  margin-top: 10%;
+  border-radius: 3%;
+  padding-bottom: 1.2%;
+}
+.fila1{
+flex-direction: row;
+display: flex;
+justify-content: space-evenly;
+}
+.fila2{
+flex-direction: row;
+display: flex;
+justify-content: space-evenly;
+}
+
+.lateral .perfil {
+  height: fit-content;
+  margin-top: 50px;
+  width: fit-content;
+}
+
+
+
+.lateral .perfil .perfil-fondo {
+  width: 200px;
+  height: 200px;
+  background-image: url("imagenes/Entrenadores/rayo.gif");
+  border-radius: 5px;
+  transition: all 0.5s;
+  transform-origin: bottom;
+}
+.lateral .perfil .perfil-imagen {
+  width: 200px;
+  height: 150px;
+  background-position: top;
+  background-size: 200px auto;
+  background-repeat: no-repeat;
+  background-image: url("imagenes/Entrenadores/entrenador1.png");
+  position: absolute;
+  transform: translateY(-150px);
+  z-index: 0;
+  transition: all 0.5s;
+}
+.lateral .perfil-texto {
+  text-align: center;
+  opacity: 0;
+}
+.lateral .perfil:hover .perfil-texto {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;  
+  color:#c3b057;
+    text-decoration: none;
+  font-family: "Comfortaa";
+  font-size: 20px;
+}
+.lateral .perfil:hover .perfil-fondo {
+  transform: perspective(500px) rotateX(60deg); 
+}
+.lateral .perfil:hover .perfil-imagen {
+  transform: translateY(-200px);
+  height: 200px;
+}
+
+
+
+
+
+.lateral .perfil .perfil-fondo2 {
+  width: 200px;
+  height: 200px;
+  background-size: cover;
+  background-image: url("imagenes/Entrenadores/gifentrenador2.gif");
+  border-radius: 5px;
+  transition: all 0.5s;
+  transform-origin: bottom;
+}
+.lateral .perfil .perfil-imagen2 {
+  width: 200px;
+  height: 150px;
+  background-position: top;
+  background-size: 200px auto;
+  background-repeat: no-repeat;
+  background-image: url("imagenes/Entrenadores/entrenador2.png");
+  position: absolute;
+  transform: translateY(-150px);
+  z-index: 0;
+  transition: all 0.5s;
+}
+.lateral .perfil:hover .perfil-fondo2 {
+  transform: perspective(500px) rotateX(60deg); 
+  background-color: rgb(0, 110, 255);
+  
+}
+.lateral .perfil:hover .perfil-imagen2 {
+  transform: translateY(-200px);
+  height: 200px;
+}
+.lateral .perfil-texto2 {
+  text-align: center;
+  opacity: 0;
+}
+.lateral .perfil:hover .perfil-texto2 {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;  
+  color:#828282;
+    text-decoration: none;
+  font-family: "Comfortaa";
+  font-size: 20px;
+  
+}
+
+
+
+.lateral .perfil .perfil-fondo3 {
+  width: 200px;
+  height: 200px;
+   background-size: cover;
+  background-image: url("imagenes/Entrenadores/gifentrenador3.gif");
+  border-radius: 5px;
+  transition: all 0.5s;
+  transform-origin: bottom;
+}
+.lateral .perfil .perfil-imagen3 {
+  width: 200px;
+  height: 150px;
+  background-position: top;
+  background-size: 200px auto;
+  background-repeat: no-repeat;
+  background-image: url("imagenes/Entrenadores/entrenador3.png");
+  position: absolute;
+  transform: translateY(-150px);
+  z-index: 0;
+  transition: all 0.5s;
+}
+.lateral .perfil:hover .perfil-fondo3 {
+  transform: perspective(500px) rotateX(60deg); 
+}
+.lateral .perfil:hover .perfil-imagen3 {
+  transform: translateY(-200px);
+  height: 200px;
+}
+.lateral .perfil-texto3 {
+  text-align: center;
+  opacity: 0;
+}
+.lateral .perfil:hover .perfil-texto3 {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;  
+  color:#8ac6d6;
+    text-decoration: none;
+  font-family: "Comfortaa";
+  font-size: 20px;
+}
+
+
+
+
+
+.lateral .perfil .perfil-fondo4 {
+  width: 200px;
+  height: 200px; 
+  background-size: cover;
+  background-image: url("imagenes/Entrenadores/gitentrenador4.gif");
+  border-radius: 5px;
+  transition: all 0.5s;
+  transform-origin: bottom;
+}
+.lateral .perfil .perfil-imagen4 {
+  width: 200px;
+  height: 150px;
+  background-position: top;
+  background-size: 200px auto;
+  background-repeat: no-repeat;
+  background-image: url("imagenes/Entrenadores/entrenador4.png");
+  position: absolute;
+  transform: translateY(-150px);
+  z-index: 0;
+  transition: all 0.5s;
+}
+.lateral .perfil:hover .perfil-fondo4 {
+  transform: perspective(500px) rotateX(60deg); 
+}
+.lateral .perfil:hover .perfil-imagen4 {
+  transform: translateY(-200px);
+  height: 200px;
+}
+.lateral .perfil-texto4 {
+  text-align: center;
+  opacity: 0;
+}
+.lateral .perfil:hover .perfil-texto4 {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;  
+  color:#661e6d;
+    text-decoration: none;
+  font-family: "Comfortaa";
+  font-size: 20px;
+}
+
+
+.lateral .perfil .perfil-fondo5 {
+  width: 200px;
+  height: 200px;
+   background-size: cover;
+  background-image: url("imagenes/Entrenadores/gifentrenador5.gif");
+  border-radius: 5px;
+  transition: all 0.5s;
+  transform-origin: bottom;
+}
+.lateral .perfil .perfil-imagen5 {
+  width: 200px;
+  height: 150px;
+  background-position: top;
+  background-size: 200px auto;
+  background-repeat: no-repeat;
+  background-image: url("imagenes/Entrenadores/entrenador5.png");
+  position: absolute;
+  transform: translateY(-150px);
+  z-index: 0;
+  transition: all 0.5s;
+}
+.lateral .perfil:hover .perfil-fondo5 {
+  transform: perspective(500px) rotateX(60deg); 
+}
+.lateral .perfil:hover .perfil-imagen5 {
+  transform: translateY(-200px);
+  height: 200px;
+}
+.lateral .perfil-texto5 {
+  text-align: center;
+  opacity: 0;
+}
+.lateral .perfil:hover .perfil-texto5 {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;  
+  color:#ae6a5b;
+  text-decoration: none;
+  font-family: "Comfortaa";
+  font-size: 20px;
+}
+
+
+.lateral .perfil .perfil-fondo6 {
+  width: 200px;
+  height: 200px;
+   background-size: cover;
+  background-image: url("imagenes/Entrenadores/gifentrenador6.gif");
+  border-radius: 5px;
+  transition: all 0.5s;
+  transform-origin: bottom;
+}
+.lateral .perfil .perfil-imagen6 {
+  width: 200px;
+  height: 150px;
+  background-position: top;
+  background-size: 200px auto;
+  background-repeat: no-repeat;
+  background-image: url("imagenes/Entrenadores/entrenador6.png");
+  position: absolute;
+  transform: translateY(-150px);
+  z-index: 0;
+  transition: all 0.5s;
+}
+.lateral .perfil:hover .perfil-fondo6 {
+  transform: perspective(500px) rotateX(60deg);
+}
+.lateral .perfil:hover .perfil-imagen6 {
+  transform: translateY(-200px);
+  height: 200px;
+}
+.lateral .perfil-texto6 {
+  text-align: center;
+  opacity: 0;
+}
+.lateral .perfil:hover .perfil-texto6 {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;  
+  color: #ff0000;
+  text-decoration: none;
+  font-family: "Comfortaa";
+  font-size: 20px;
+}
+
+a{
+  text-decoration: none;
+  font-family: "Comfortaa";
+  color: black;
+  margin-top: 3%;
+  margin-bottom: 1.3%;
+  font-size: 150%;
+}
